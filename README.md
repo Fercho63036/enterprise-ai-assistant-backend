@@ -4,13 +4,13 @@ Initial backend scaffold for Enterprise AI Assistant. The application uses FastA
 
 ## Run locally
 
-Python 3.9 or newer is required. The existing `requirements.txt` is the dependency source for this scaffold.
+Python 3.13 is required. The existing `requirements.txt` is the dependency source for this scaffold.
 
 ```bash
-python3 -m venv .venv
+python3.13 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-uvicorn app.main:app --reload
+python -m uvicorn app.main:app --reload --reload-dir app
 ```
 
 Open `http://127.0.0.1:8000/docs` for Swagger UI or `http://127.0.0.1:8000/openapi.json` for the OpenAPI schema. `GET /api/v1/health` returns `{"status":"ok"}`. No database, cache, LLM, or cloud service is needed to run the application.

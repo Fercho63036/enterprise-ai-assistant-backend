@@ -4,13 +4,13 @@ Estructura inicial del backend de Enterprise AI Assistant. La aplicación utiliz
 
 ## Ejecución local
 
-Se requiere Python 3.9 o posterior. `requirements.txt` contiene las dependencias existentes del proyecto.
+Se requiere Python 3.13. `requirements.txt` contiene las dependencias existentes del proyecto.
 
 ```bash
-python3 -m venv .venv
+python3.13 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-uvicorn app.main:app --reload
+python -m uvicorn app.main:app --reload --reload-dir app
 ```
 
 Swagger UI está disponible en `http://127.0.0.1:8000/docs` y el esquema OpenAPI en `http://127.0.0.1:8000/openapi.json`. `GET /api/v1/health` responde `{"status":"ok"}`. No se necesitan bases de datos, caché, LLM ni servicios cloud para iniciar la aplicación.

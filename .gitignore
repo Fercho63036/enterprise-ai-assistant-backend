@@ -10,3 +10,8 @@ __pycache__/
 .mypy_cache/
 .coverage
 htmlcov/
+*.egg-info/
+dist/
+build/
+
+.venv-py39-backup/

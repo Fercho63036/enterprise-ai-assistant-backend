@@ -33,3 +33,19 @@ python -m unittest discover -s tests/integration -p 'test_*.py'
 ```
 
 Estas pruebas usan los paquetes FastAPI y HTTPX ya instalados; no requieren instalar dependencias adicionales.
+
+## Herramientas de desarrollo
+
+Instalar las dependencias de desarrollo:
+
+```bash
+python -m pip install -r requirements-dev.txt
+```
+
+Ejecutar las verificaciones de calidad:
+
+```bash
+python -m ruff check app tests
+python -m ruff format --check app tests
+python -m mypy app tests
+```

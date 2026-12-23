@@ -33,3 +33,19 @@ python -m unittest discover -s tests/integration -p 'test_*.py'
 ```
 
 The checks use the installed FastAPI and HTTPX packages; they do not require an additional test dependency.
+
+## Development tools
+
+Install development dependencies:
+
+```bash
+python -m pip install -r requirements-dev.txt
+```
+
+Run quality checks:
+
+```bash
+python -m ruff check app tests
+python -m ruff format --check app tests
+python -m mypy app tests
+```
